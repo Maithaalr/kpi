@@ -1,7 +1,7 @@
 import sqlite3
 import os
 
-DB_NAME = "tasks.db"
+DB_NAME = "taskss.db"
 UPLOAD_DIR = "uploads"
 
 os.makedirs(UPLOAD_DIR, exist_ok=True)
